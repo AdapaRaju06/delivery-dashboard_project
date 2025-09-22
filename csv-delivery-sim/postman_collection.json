@@ -1,0 +1,37 @@
+{
+  "info": {
+    "name": "CSV Delivery API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Drivers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/drivers"
+        }
+      }
+    },
+    {
+      "name": "Simulate",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"available_drivers\": 2, \"route_start_time\": \"09:00\", \"max_hours_per_driver\": 8}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/simulate"
+        }
+      }
+    }
+  ]
+}
